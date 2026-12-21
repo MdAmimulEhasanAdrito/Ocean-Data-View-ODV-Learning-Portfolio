@@ -1,0 +1,75 @@
+
+[General]
+CollectionFormat = ODVCF6
+DataField = Ocean
+DataType = Profiles
+Description = Data from the World Ocean Database (https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html)
+NumberOfMetaVariables = 33
+NumberOfVariables = 27
+PrimaryVariableIndex = 1
+SampleQualityFlagSchema = ODV
+StationQualityFlagSchema = WODSTATION
+
+[Meta Variables]
+0001 = Cruise;;INDEXED_TEXT;4;0;0;WOD;METACRUISE;
+0002 = Station;;TEXT;21;0;0;WOD;METASTATION;
+0003 = Type;;TEXT;2;0;0;WOD;METATYPE;
+0004 = Longitude;degrees_east;FLOAT;4;3;0;WOD;METALONGITUDE;
+0005 = Latitude;degrees_north;FLOAT;4;3;0;WOD;METALATITUDE;
+0006 = Year;;SHORT;2;0;0;WOD;METAYEAR;
+0007 = Month;;BYTE;1;0;0;WOD;METAMONTH;
+0008 = Day;;BYTE;1;0;0;WOD;METADAY;
+0009 = Hour;;BYTE;1;0;0;WOD;METAHOUR;
+0010 = Minute;;BYTE;1;0;0;WOD;METAMINUTE;
+0011 = Second;;FLOAT;4;0;0;WOD;METASECOND;
+0012 = Accession Number;;UNSIGNED_INTEGER;4;0;0;WOD;METAACCESSIONNUMBER;
+0013 = Bot. Depth;m;FLOAT;4;0;0;WOD;METABOTDEPTH;
+0014 = PrimaryVarMin;;FLOAT;4;2;0;WOD;METAPRIMVARMIN;
+0015 = PrimaryVarMax;;FLOAT;4;2;0;WOD;METAPRIMVARMAX;
+0016 = WODprofile Flags;;INDEXED_TEXT;4;0;0;WOD;METAPROFILEQF;Profile quality flags by data variable: 0 (accepted cast), 1 (failed annual standard deviation check), 2 (two or more density inversions (Levitus, 1982 criteria)), 3 (flagged cruise), 4 (failed seasonal standard deviation check), 5 (failed monthly standard deviation check), 6 (failed annual and seasonal standard deviation check), 7 (bullseye from standard level data or failed annual and monthly standard deviation check), 8 (failed seasonal and monthly standard deviation check), 9 (failed annual, seasonal and monthly standard deviation check)
+0017 = NODC Accession Number;;UNSIGNED_INTEGER;4;0;0;WOD;METABASIC;Access_no | NODC_accession_number
+0018 = WOD Cruise Identifier;;INDEXED_TEXT;4;0;0;WOD;METAEXTRACRUISEINFO;WOD_cruise_identifier
+0019 = WOD Unique Cast;;UNSIGNED_INTEGER;4;0;0;WOD;METACASTINFO;wod_unique_cast
+0020 = Platform;;INDEXED_TEXT;4;0;0;WOD;METAPLATFORM;Platform | Name of platform from which measurements were taken
+0021 = Project;;INDEXED_TEXT;4;0;0;WOD;METAPROJECT;Project | Name or acronym of project under which data were measured
+0022 = Originator's Cruise or Platform Code;;INDEXED_TEXT;4;0;0;WOD;METAORIGCRUISE;originators_cruise_identifier
+0023 = Originator's Station;;INDEXED_TEXT;4;0;0;WOD;METAORIGSTATION;originators_station_identifier
+0024 = Originator's Station Number;;UNSIGNED_INTEGER;4;0;0;WOD;METABASIC;Orig_Stat_Num | Number assigned to a given station by data originator
+0025 = Investigator;;INDEXED_TEXT;4;0;0;WOD;METAINVESTIGATOR;Primary_Investigator
+0026 = Institution;;INDEXED_TEXT;4;0;0;WOD;METAINSTITUTION;Institute | Name of institute which collected data
+0027 = Source;;INDEXED_TEXT;4;0;0;WOD;METASOURCEINFO;dbase_orig | Database from which data were extracted
+0028 = Instruments;;INDEXED_TEXT;4;0;0;WOD;METAINSTRUMENTS; | Devices used for measurement
+0029 = Probe Type;;INDEXED_TEXT;4;0;0;WOD;METAPROBETYPE; dataset | WOD_dataset
+0030 = Vehicle Type;;INDEXED_TEXT;4;0;0;WOD;METAVEHICLETYPE; Ocean_Vehicle | Ocean_Vehicle
+0031 = Methods;;INDEXED_TEXT;4;0;0;WOD;METAMETHODINFO; | 
+0032 = pH Scale;;INDEXED_TEXT;4;0;0;WOD;METAPHSCALE;pH_Scale | Scale upon which values were measured
+0033 = Depth Correction Info;;INDEXED_TEXT;4;0;0;WOD;METADEPTHCORRECTIONINFO;needs_z_fix | Depth correction information
+
+[Variables]
+0001 = Depth;m;FLOAT;4;0;0;WOD;BASIC;z | Depth below sea surface
+0002 = Temperature;degrees_C;FLOAT;4;2;0;WOD;BASIC;Temperature | Sea water temperature
+0003 = Salinity;psu;FLOAT;4;3;0;WOD;BASIC;Salinity | Sea water salinity
+0004 = Oxygen;~$m~#mol/kg;FLOAT;4;1;0;WOD;BASIC;Oxygen | Mole concentration of oxygen in sea water
+0005 = Phosphate;~$m~#mol/kg;FLOAT;4;2;0;WOD;BASIC;Phosphate | Mole concentration of phosphate in sea water
+0006 = Silicate;~$m~#mol/kg;FLOAT;4;1;0;WOD;BASIC;Silicate | Mole concentration of silicate in sea water
+0007 = Nitrate;~$m~#mol/kg;FLOAT;4;1;0;WOD;BASIC;Nitrate | Mole concentration of nitrate in sea water
+0008 = Nitrite;~$m~#mol/kg;FLOAT;4;1;0;WOD;BASIC; | Mole concentration of nitrite in sea water
+0009 = pH;;FLOAT;4;3;0;WOD;BASIC;pH | pH
+0010 = Chlorophyll;~$m~#g/l;FLOAT;4;2;0;WOD;BASIC;Chlorophyll | Mass concentration of chlorophyll in sea water
+0011 = Plankton/Biomass;;FLOAT;4;2;0;WOD;BASIC;
+0012 = Alkalinity;meq/l;FLOAT;4;3;0;WOD;BASIC;Alkalinity | Sea water alkalinity expressed as mole equivalent
+0013 = NO2+NO3;~$m~#mol/kg;FLOAT;4;1;0;WOD;BASIC;
+0014 = pCO~_2;~$m~#atm;FLOAT;4;1;0;WOD;BASIC;pCO2 | Sea water carbon dioxide partial pressure
+0015 = tCO~_2;mmol/l;FLOAT;4;3;0;WOD;BASIC;tCO2 | Mole concentration of dissolved inorganic carbon in sea water
+0016 = Tritium;TU;FLOAT;4;2;0;WOD;BASIC;Tritium | Tritium
+0017 = Helium;nmol/kg;FLOAT;4;2;0;WOD;BASIC;Helium | Helium
+0018 = ~$d~#~^3He;%;FLOAT;4;2;0;WOD;BASIC;DeltaHe3 | DeltaHe3
+0019 = ~$D~#~^1~^4C;~%;FLOAT;4;0;0;WOD;BASIC;DeltaC14 | DeltaC14
+0020 = ~$d~#~^1~^3C;~%;FLOAT;4;2;0;WOD;BASIC;DeltaC13 | DeltaC13
+0021 = Argon;nmol/kg;FLOAT;4;2;0;WOD;BASIC;
+0022 = Neon;nmol/kg;FLOAT;4;2;0;WOD;BASIC;Neon | Neon
+0023 = CFC11;pmol/kg;FLOAT;4;2;0;WOD;BASIC;CFC11 | CFC11
+0024 = CFC12;pmol/kg;FLOAT;4;2;0;WOD;BASIC;CFC12 | CFC12
+0025 = CFC113;pmol/kg;FLOAT;4;2;0;WOD;BASIC;CFC113 | CFC113
+0026 = ~$d~#~^1~^8O;~%;FLOAT;4;2;0;WOD;BASIC;Oxy18 | Oxy18
+0027 = Transmissivity;m~^-~^1;FLOAT;4;3;0;WOD;BASIC;
